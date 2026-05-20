@@ -1,12 +1,15 @@
 class_name DemoHudBase
 extends Control
 
+
 func _get_bindings() -> Array:
 	return []
+
 
 func _ready() -> void:
 	for binding in _get_bindings():
 		_bind(binding[0], binding[1], binding[2])
+
 
 func _bind(widget_name: StringName, target: Node, properties: Array) -> void:
 	if not target:
@@ -28,6 +31,7 @@ func _bind(widget_name: StringName, target: Node, properties: Array) -> void:
 		widget.item_selected.connect(_apply_value.bind(target, properties))
 	else:
 		push_warning("DemoHud: unsupported widget type for '%s'" % widget_name)
+
 
 func _apply_value(value: Variant, target: Node, properties: Array) -> void:
 	for prop in properties:

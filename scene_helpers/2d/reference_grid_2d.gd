@@ -30,6 +30,7 @@ const ORIGIN_MARKER_COLOR: Color = Color(1.0, 1.0, 1.0, 1.0)
 		show_origin_marker = value
 		queue_redraw()
 
+
 func _draw() -> void:
 	if cell_size <= 0.0 or half_extent <= 0.0:
 		return
