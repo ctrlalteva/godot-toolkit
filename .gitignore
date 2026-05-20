@@ -1,0 +1,55 @@
+# Godot 4+ project cache
+.godot/
+
+# Godot 3 legacy (safe to keep for migrated projects)
+.import/
+
+# Imported translations from CSVs
+*.translation
+
+# Export presets often contain encryption keys or signing secrets
+# Comment this out if your team needs shared exports and you've audited the file
+export_presets.cfg
+
+# Mono/.NET (only relevant if using C#)
+.mono/
+data_*/
+mono_crash.*.json
+*.csproj.user
+*.sln.iml
+bin/
+obj/
+
+# Build output
+build/
+*.exe
+*.app
+*.x86_64
+*.dmg
+*.apk
+*.aab
+*.ipa
+
+# OS junk
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs and crash dumps
+logs/
+*.log
+crash.dmp
+
+# toolkit specs (used in development for notes/scratchpad)
+specs/
