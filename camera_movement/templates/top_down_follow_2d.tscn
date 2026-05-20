@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bjueofcu3wms8"]
+
+[ext_resource type="PackedScene" uid="uid://cp5nxnpf8i2q6" path="res://camera_movement/movement/2d/top_down/top_down.tscn" id="1_8l7o7"]
+[ext_resource type="PackedScene" uid="uid://cqfw53csfeyf7" path="res://camera_movement/camera/2d/follow_2d/follow_2d.tscn" id="2_uyskw"]
+[ext_resource type="PackedScene" uid="uid://7y5ofh58nxna" path="res://scene_helpers/2d/reference_grid_2d.tscn" id="3_22rme"]
+
+[node name="TopDownFollow2d" type="Node2D" unique_id=179333261]
+
+[node name="ReferenceGrid2d" parent="." unique_id=545784005 instance=ExtResource("3_22rme")]
+
+[node name="TopDown" parent="." unique_id=449043308 instance=ExtResource("1_8l7o7")]
+
+[node name="Follow2d" parent="." unique_id=982171788 node_paths=PackedStringArray("follow_target") instance=ExtResource("2_uyskw")]
+follow_target = NodePath("../TopDown")

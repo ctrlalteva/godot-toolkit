@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cp5nxnpf8i2q6"]
+
+[ext_resource type="Texture2D" uid="uid://bsvr6eysgtm0m" path="res://icon.svg" id="1_6av8a"]
+[ext_resource type="Script" uid="uid://c6kv6120qdywu" path="res://camera_movement/movement/2d/top_down/top_down.gd" id="1_42rgh"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6av8a"]
+size = Vector2(128, 128)
+
+[node name="TopDown" type="CharacterBody2D" unique_id=449043308]
+rotation = -1.5707964
+script = ExtResource("1_42rgh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=620429917]
+shape = SubResource("RectangleShape2D_6av8a")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1745816585]
+rotation = 1.5707964
+texture = ExtResource("1_6av8a")
