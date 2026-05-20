@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://d1b55bhpalk0v"]
+
+[ext_resource type="Script" uid="uid://cw5np55oha1lb" path="res://scene_helpers/ui/labeled_toggle.gd" id="1_2v3ae"]
+
+[node name="LabeledToggle" type="HBoxContainer" unique_id=1305361710]
+offset_right = 29.0
+offset_bottom = 24.0
+script = ExtResource("1_2v3ae")
+label_text = null
+initial_state = null
+
+[node name="Label" type="Label" parent="." unique_id=2145839536]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="CheckBox" type="CheckBox" parent="." unique_id=1171867951]
+unique_name_in_owner = true
+layout_mode = 2

@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://cp5nxnpf8i2q6" path="res://camera_movement/movement/2d/top_down/top_down.tscn" id="1_8l7o7"]
 [ext_resource type="PackedScene" uid="uid://cqfw53csfeyf7" path="res://camera_movement/camera/2d/follow_2d/follow_2d.tscn" id="2_uyskw"]
 [ext_resource type="PackedScene" uid="uid://7y5ofh58nxna" path="res://scene_helpers/2d/reference_grid_2d.tscn" id="3_22rme"]
+[ext_resource type="PackedScene" uid="uid://dwronwmfceqk5" path="res://camera_movement/templates/top_down_follow_2d/demo_hud.tscn" id="4_kka1t"]
 
 [node name="TopDownFollow2D" type="Node2D" unique_id=179333261]
 
@@ -12,3 +13,9 @@
 
 [node name="Follow2D" parent="." unique_id=982171788 node_paths=PackedStringArray("follow_target") instance=ExtResource("2_uyskw")]
 follow_target = NodePath("../TopDown")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1251608536]
+
+[node name="DemoHudPanel" parent="CanvasLayer" unique_id=813980820 node_paths=PackedStringArray("top_down", "camera") instance=ExtResource("4_kka1t")]
+top_down = NodePath("../../TopDown")
+camera = NodePath("../../Follow2D")

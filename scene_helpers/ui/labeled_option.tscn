@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://b7d2un3008el7"]
+
+[ext_resource type="Script" uid="uid://bdl2y2pbmnh0b" path="res://scene_helpers/ui/labeled_option.gd" id="1_yrhs3"]
+
+[node name="LabeledOption" type="HBoxContainer" unique_id=272564149]
+offset_right = 37.0
+offset_bottom = 23.0
+script = ExtResource("1_yrhs3")
+
+[node name="Label" type="Label" parent="." unique_id=924770952]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="OptionButton" type="OptionButton" parent="." unique_id=522701594]
+unique_name_in_owner = true
+layout_mode = 2

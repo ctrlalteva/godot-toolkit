@@ -34,10 +34,10 @@ func _draw() -> void:
 	if cell_size <= 0.0 or half_extent <= 0.0:
 		return
 
-	var line_count: int = int(half_extent / cell_size)
+	var line_count := int(half_extent / cell_size)
 
 	for i in range(-line_count, line_count + 1):
-		var pos: float = i * cell_size
+		var pos := i * cell_size
 		var v_from := Vector2(pos, -half_extent)
 		var v_to := Vector2(pos, half_extent)
 		var h_from := Vector2(-half_extent, pos)
