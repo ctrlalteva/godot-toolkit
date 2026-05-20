@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://7y5ofh58nxna"]
+
+[ext_resource type="Script" uid="uid://1p3iqoxbi6jw" path="res://scene_helpers/2d/reference_grid_2d.gd" id="1_t04fa"]
+
+[node name="ReferenceGrid2d" type="Node2D" unique_id=545784005]
+script = ExtResource("1_t04fa")
